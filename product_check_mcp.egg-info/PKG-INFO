@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: product-check-mcp
+Version: 0.1.0
+Summary: 가전 상품 등록 검수 MCP 서버
+Requires-Python: >=3.10
+Requires-Dist: mcp>=2
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"

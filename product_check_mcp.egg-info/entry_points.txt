@@ -1,0 +1,2 @@
+[console_scripts]
+product-check-mcp = product_check.server:main

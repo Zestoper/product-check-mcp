@@ -1,0 +1,7 @@
+data/*.db
+reports/
+__pycache__/
+.venv/
+.env
+*.json
+data/export*.csv
