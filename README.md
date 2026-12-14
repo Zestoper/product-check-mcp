@@ -6,6 +6,10 @@ Claude에게 "검수 걸리는 상품 찾아서 정리해 줘"라고 말하면 C
 
 ## 한눈에 보기
 
+
+https://github.com/user-attachments/assets/61dddc4f-01fd-4e81-8e5c-6a569c9af7f7
+
+
 ```mermaid
 flowchart LR
     U[사용자] -->|자연어 요청| C[Claude Code / Claude Desktop]
